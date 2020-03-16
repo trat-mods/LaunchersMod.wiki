@@ -3,7 +3,9 @@ The _max amount of stackable launcher blocks_ is **4**.
 
 Keep in mind that the top launcher block is the _main_ one and it is responsible for setting the base force multiplier. That basically means that using a Powered Launcher Block on top of a Normal Launcher Block is more effective than using a normal one on top of a powered one. 
 
-To activate a launcher block press the _jump_ button while standing on it. Falling on a launcher block will prevent the player from taking any damage, even if crouching. However, it is important to remember that because of the way Minecraft manages blocks borders, falling onto the extreme border of the block may cause the player to actually take fall damage.
+To activate a launcher block a redstone pulse is needed. Falling on a launcher block will prevent the player from taking any damage, even if crouching. However, it is important to remember that because of the way Minecraft manages blocks borders, falling onto the extreme border of the block may cause the player to actually take fall damage.
+
+Launcher blocks can't extend if they are already moving or they are extended.
 
 **Launcher Block**  
 _Base force:_ **1**   
