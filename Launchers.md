@@ -5,7 +5,7 @@ Keep in mind that the top launcher block is the _main_ one and it is responsible
 
 To activate a launcher block a redstone pulse is needed. Falling on a launcher block will prevent the player from taking any damage, even if crouching. However, it is important to remember that because of the way Minecraft manages blocks borders, falling onto the extreme border of the block may cause the player to actually take fall damage.
 
-Launcher blocks can't extend if they are already moving or they are extended.
+Launcher blocks can move only if they are retracted and the block pos above is not occupied.
 
 **Launcher Block**  
 _Base force:_ **1**   
