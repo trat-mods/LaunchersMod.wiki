@@ -7,21 +7,30 @@ To activate a launcher block a redstone pulse is needed. Falling on a launcher b
 
 Launcher blocks can move only if they are retracted and the block pos above is not occupied.
 
-**Launcher Block**  
+## Launcher Block  
+
+![launcherRecipe](https://user-images.githubusercontent.com/31132987/78308522-fc58e200-7548-11ea-9195-2e9faa4cc247.png)   
+
 _Base force:_ **1**   
 _Stack power percentage:_ **32.5%**    
 _Effective stack force:_ **0.325**  
 
 ***
 
-**Powered Launcher Block**  
+## Powered Launcher Block  
+
+![PLauncherRecipe](https://user-images.githubusercontent.com/31132987/78308525-fcf17880-7548-11ea-815f-bc45d9f1a1ad.png)   
+
 _Base force:_ **2**   
 _Stack power percentage:_ **32.5%**   
 _Effective stack force:_ **0.65**  
 
 ***
 
-**Extreme Launcher Block**  
+## Extreme Launcher Block    
+
+![exLauncherRecipe](https://user-images.githubusercontent.com/31132987/78308521-fbc04b80-7548-11ea-8a37-7ad6fe9a3193.png)  
+
 _Base force:_ **3**   
 _Stack power percentage:_ **32.5%**  
 _Effective stack force:_ **0.975**     
