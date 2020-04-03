@@ -3,7 +3,7 @@
 </p>
 
 Launchers can be stacked up to increase their power.  
-The _max amount of stackable launchers is **4**. 
+The _max amount of stackable launchers_ is **4**. 
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/31132987/78309969-ccabd900-754c-11ea-86ed-ae5672b8027f.gif">
