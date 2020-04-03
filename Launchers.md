@@ -1,5 +1,14 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/31132987/78310953-c23f0e80-754f-11ea-972a-0d55f31e4f3d.png">
+</p>
+
 Launcher blocks can be stacked up to increase their power.  
 The _max amount of stackable launcher blocks_ is **4**. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/31132987/78309969-ccabd900-754c-11ea-86ed-ae5672b8027f.gif">
+</p>
+
 
 Keep in mind that the top launcher block is the _main_ one and it is responsible for setting the base force multiplier. That basically means that using a Powered Launcher Block on top of a Normal Launcher Block is more effective than using a normal one on top of a powered one. 
 
