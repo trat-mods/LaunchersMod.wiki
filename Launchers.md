@@ -2,7 +2,7 @@
   <img src="https://user-images.githubusercontent.com/31132987/78310953-c23f0e80-754f-11ea-972a-0d55f31e4f3d.png">
 </p>
 
-Launcher can be stacked up to increase their power.  
+Launchers can be stacked up to increase their power.  
 The _max amount of stackable launchers is **4**. 
 
 <p align="center">
