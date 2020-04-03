@@ -14,7 +14,7 @@ Keep in mind that the top launcher is the _main_ one and it is responsible for s
 
 To activate a launcher a redstone pulse is needed. Falling on a launcher will prevent the player from taking any damage, even if crouching. However, it is important to remember that because of the way Minecraft manages blocks borders, falling onto the extreme border of the block may cause the player to actually take fall damage.
 
-Launchers can move only if they are retracted and the block pos above is not occupied.
+Launchers can move only if they are retracted and the block position above is not occupied.
 
 ## Launcher
 
