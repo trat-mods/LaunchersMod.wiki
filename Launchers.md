@@ -67,4 +67,4 @@ With **Fi** as the force applied by the i-esim launchers, the total force **Ft**
 
 *Ft = F1 + F2 + F3 + F4 = 4.165*
 
-Because of the obviously non linear gravity implementation in Minecraft and because of the numerous possible configurations of Launcher stacks, it is difficult to implement a correspondence between the force applied and the number of vertical blocks. That basically means: test various configurations in order to find the best one for your current situation!
+Because of the obviously non linear gravity implementation in Minecraft and because of the numerous possible configurations of Launcher stacks, it is difficult to implement a correspondence between the force applied and the number of vertical blocks travelled. That basically means: test various configurations in order to find the best one for your current situation!
