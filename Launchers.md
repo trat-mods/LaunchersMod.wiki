@@ -62,7 +62,9 @@ Given the following stack (starting form the top Launcher):
 With **Fi** as the force applied by the i-esim launchers, the total force **Ft** can be calculated as follows:    
 * The main launcher is the top one, the number 1, it means that it applies its base force --> *F1 = 2.125*   
 * The second and the third apply their effective stack force, both are extreme launchers --> *F2 = F3 = 0.81125*   
-* The last one is a normal launcer and it applies its effective stack force --> *F4 = 0.4175*  
+* The last one is a normal launcer and it applies its effective stack force --> *F4 = 0.4175*    
+
+
 *Ft = F1 + F2 + F3 + F4 = 4.165*
 
 Because of the obviously non linear gravity implementation in Minecraft and because of the numerous possible configurations of Launcher stacks, it is difficult to implement a correspondence between the force applied and the number of vertical blocks. That basically means: test various configurations in order to find the best one for your current situation!
