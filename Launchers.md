@@ -72,12 +72,9 @@ To obtain the final force **Ftot**, the base force is multiplied by the stack mu
 
 ### Height table
 The following table can be used to approximate the height that can be reached with a certain force:   
- 
-Column 1: *force*   
-Column 2: *height in blocks*   
-Accuracy: *+- 2 blocks*     
+Accuracy: *± 2 blocks*     
 
-![velocity_blocks](https://user-images.githubusercontent.com/31132987/79651258-9f4c6580-81b1-11ea-8fd2-d24f34d20833.PNG)
+![velocity_blocks](https://user-images.githubusercontent.com/31132987/79662717-f43dab00-81b4-11ea-90b8-bb4d8abd3095.PNG)
 
 
 
