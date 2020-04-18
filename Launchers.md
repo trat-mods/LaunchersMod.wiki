@@ -50,9 +50,10 @@ _Effective stack multiplier:_ **0.81125**
 * _**Stack power percentage:**_  it represents the percentage of the base force that gets added to the stack multiplier when the launcher is stacked  
 * _**Effective stack multiplier:**_  it represents the effective force added when the launcher is stacked (baseForce x stackPowerPercentage)  
 
+***
 
 
-## Example of a stack force calculation  
+### Example of a stack force calculation  
   
 Given the following stack (starting form the top Launcher): 
 1. Powered Launcher   
@@ -67,7 +68,17 @@ Now, with **Stot** as the total stack multiplier starting at 1: *Stot = 1*, each
 * Number 4 is a Normal Launcher -> *Stot += 0.41875 = 3.04125*   
 
 To obtain the final force **Ftot**, the base force is multiplied by the stack multiplier:  
-*Ftot = Fb x Stot = 2.125 x 3.04125 = 6.4626*
+*Ftot = Fb x Stot = 2.125 x 3.04125 = 6.4626*   
+
+### Height table
+The following table can be used to approximate the height that can be reached with a certain force:   
+ 
+Column 1: *force*   
+Column 2: *height in blocks*   
+Accuracy: *+- 2 blocks*     
+
+![velocity_blocks](https://user-images.githubusercontent.com/31132987/79651258-9f4c6580-81b1-11ea-8fd2-d24f34d20833.PNG)
+
 
 
 
