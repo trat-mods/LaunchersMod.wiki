@@ -22,7 +22,7 @@ Launchers can move only if they are retracted and the block position above is no
 
 _Base force:_ **1.25**   
 _Stack power percentage:_ **33.5%**    
-_Effective stack force:_ **0.41875**  
+_Effective stack multiplier:_ **0.41875**  
 
 ***
 
@@ -32,7 +32,7 @@ _Effective stack force:_ **0.41875**
 
 _Base force:_ **2.125**   
 _Stack power percentage:_ **29.75%**   
-_Effective stack force:_ **0.63218**  
+_Effective stack multiplier:_ **0.63218**  
 
 ***
 
@@ -42,29 +42,32 @@ _Effective stack force:_ **0.63218**
 
 _Base force:_ **2.95**   
 _Stack power percentage:_ **27.5%**  
-_Effective stack force:_ **0.81125**     
+_Effective stack multiplier:_ **0.81125**     
 
 ***
 
 * _**Base force:**_ it represents the base force applied  
-* _**Stack power percentage:**_  it represents the percentage of the base force that gets applied when the launcher is stacked  
-* _**Effective stack force:**_  it represents the effective force added when the launcher is stacked (baseForce x stackPowerPercentage)  
+* _**Stack power percentage:**_  it represents the percentage of the base force that gets added to the stack multiplier when the launcher is stacked  
+* _**Effective stack multiplier:**_  it represents the effective force added when the launcher is stacked (baseForce x stackPowerPercentage)  
 
- 
+
 
 ## Example of a stack force calculation  
+  
 Given the following stack (starting form the top Launcher): 
 1. Powered Launcher   
 2. Extreme Launcher   
 3. Extreme Launcher
 4. Launcher  
-    
-With **Fi** as the force applied by the i-esim launchers, the total force **Ft** can be calculated as follows:    
-* The main launcher is the top one, the number 1, it means that it applies its base force --> *F1 = 2.125*   
-* The second and the third apply their effective stack force, both are extreme launchers --> *F2 = F3 = 0.81125*   
-* The last one is a normal launcer and it applies its effective stack force --> *F4 = 0.4175*    
+
+The base force **Fb** is applied by the top launcher, the number one, so *Fb = 2.125*.    
+Now, with **Stot** as the total stack multiplier starting at 1: *Stot = 1*, each stacked launcher (starting so from the second) will add its own stack multiplier to *Stot*:       
+* Numbers 2 and 3 are Extreme Launchers, so they both add the same multiplier -> 
+*Stot += 0.81125 + 0.81125 = 2.6225*     
+* Number 4 is a Normal Launcher -> *Stot += 0.41875 = 3.04125*   
+
+To obtain the final force **Ftot**, the base force is multiplied by the stack multiplier:  
+*Ftot = Fb x Stot = 2.125 x 3.04125 = 6.4626*
 
 
-*Ft = F1 + F2 + F3 + F4 = 4.165*
 
-Because of the obviously non linear gravity implementation in Minecraft and because of the numerous possible configurations of Launcher stacks, it is difficult to implement a correspondence between the force applied and the number of vertical blocks travelled. That basically means: test various configurations in order to find the best one for your current situation!
