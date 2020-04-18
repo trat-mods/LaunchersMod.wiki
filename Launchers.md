@@ -20,9 +20,9 @@ Launchers can move only if they are retracted and the block position above is no
 
 ![launcherRecipe](https://user-images.githubusercontent.com/31132987/78308522-fc58e200-7548-11ea-9195-2e9faa4cc247.png)   
 
-_Base force:_ **1**   
-_Stack power percentage:_ **32.5%**    
-_Effective stack force:_ **0.325**  
+_Base force:_ **1.25**   
+_Stack power percentage:_ **33.5%**    
+_Effective stack force:_ **0.41875**  
 
 ***
 
@@ -30,9 +30,9 @@ _Effective stack force:_ **0.325**
 
 ![PLauncherRecipe](https://user-images.githubusercontent.com/31132987/78308525-fcf17880-7548-11ea-815f-bc45d9f1a1ad.png)   
 
-_Base force:_ **2**   
-_Stack power percentage:_ **32.5%**   
-_Effective stack force:_ **0.65**  
+_Base force:_ **2.125**   
+_Stack power percentage:_ **29.75%**   
+_Effective stack force:_ **0.63218**  
 
 ***
 
@@ -40,9 +40,9 @@ _Effective stack force:_ **0.65**
 
 ![exLauncherRecipe](https://user-images.githubusercontent.com/31132987/78308521-fbc04b80-7548-11ea-8a37-7ad6fe9a3193.png)  
 
-_Base force:_ **3**   
-_Stack power percentage:_ **32.5%**  
-_Effective stack force:_ **0.975**     
+_Base force:_ **2.95**   
+_Stack power percentage:_ **27.5%**  
+_Effective stack force:_ **0.81125**     
 
 ***
 
