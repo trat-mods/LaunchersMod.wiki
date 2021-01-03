@@ -1,7 +1,8 @@
 
 <h2>Directional Launchers</h2>
 
-Launchers can be oriented in any direction. In this case, the force is multiplied by a factor, increasing the raw power. There is no table for directional Launchers since the distance that can be travelled depends on the surface and other factors. Directional Launchers allows for fast items and player trasportation in any direction, as shown in the *.gif* below.
+Launchers can be oriented in any direction. In this case, the force is multiplied by a factor, increasing the raw power. There is no table for directional Launchers since the distance that can be travelled depends on the surface and other factors.  
+Directional Launchers allow for fast items and player trasportation in any direction, as shown in the *.gif* below.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/31132987/103489615-1dbb6700-4e16-11eb-8f11-9e4c910529f6.gif">
