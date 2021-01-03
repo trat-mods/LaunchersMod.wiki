@@ -3,3 +3,5 @@
 [Introduction](https://github.com/tratteo/LaunchersMod/wiki/Introduction)
 
 [Recipes](https://github.com/tratteo/LaunchersMod/wiki/Recipes)
+
+[Advanced](https://github.com/tratteo/LaunchersMod/wiki/Advanced)
