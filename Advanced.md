@@ -28,7 +28,7 @@ To obtain the final force **Ftot**, the base force is multiplied by the stack mu
 *Ftot = Fb x Stot = 2.125 x 3.04125 = 6.4626*   
 
 ### Using the `lcalc` command    
-The `lcalc` command can be used in order to calculate the force of a given Launchers Stack:  
+The `lcalc` command can be used in order to calculate the force of a given **vertical** Launchers Stack:  
 *Parameters*:   
 `l : Launcher`  
 `p: Powered Launcher`   
