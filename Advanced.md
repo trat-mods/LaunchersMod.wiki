@@ -19,7 +19,7 @@ Given the following stack (starting from the top Launcher):
 4. Launcher  
 
 The base force **Fb** is applied by the top launcher, the number one, so *Fb = 2.125*.    
-Now, with **Stot** as the total stack multiplier starting at 1: *Stot = 1*, each stacked launcher (starting so from the second) will add its own stack multiplier to *Stot*:       
+Now, with **Stot** as the total stack multiplier starting at 1: *Stot = 1*, each stacked launcher (starting from the second) will add its own stack multiplier to *Stot*:       
 * Numbers 2 and 3 are Extreme Launchers, so they both add the same multiplier -> 
 *Stot += 0.81125 + 0.81125 = 2.6225*     
 * Number 4 is a Normal Launcher -> *Stot += 0.41875 = 3.04125*   
