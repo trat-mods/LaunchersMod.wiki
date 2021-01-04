@@ -12,7 +12,7 @@ By activating them with tripwires and other methods, directional Launchers allow
 
 ### Example of a vertical stack force calculation  
   
-Given the following stack (starting form the top Launcher): 
+Given the following stack (starting from the top Launcher): 
 1. Powered Launcher   
 2. Extreme Launcher   
 3. Extreme Launcher
